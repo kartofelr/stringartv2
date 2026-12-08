@@ -1,0 +1,29 @@
+# Allowlist: ignore everything, then let in only the code, the input images,
+# the README showcase files and the repo's own text files. Anything a run
+# writes (out/, videos/, renders next to an input, caches) stays out.
+/*
+
+!/.gitignore
+!/LICENSE
+!/README.md
+!/requirements.txt
+
+# code
+!/src/
+/src/*
+!/src/*.py
+
+# input images and their credits
+!/images/
+/images/*
+!/images/*.jpg
+!/images/SOURCES.txt
+
+# README showcase (made from images/portrait_closeup.jpg and portrait_sunglasses.jpg)
+!/assets/
+/assets/*
+!/assets/bw.jpg
+!/assets/color.jpg
+!/assets/live.gif
+
+.DS_Store

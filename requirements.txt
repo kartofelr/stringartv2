@@ -1,0 +1,6 @@
+numba>=0.61
+numpy
+pillow
+pyobjc-framework-Metal>=10; sys_platform == "darwin"   # GPU version (stringart_gpu.py)
+opencv-python   # live mode (stringart_live.py): camera, window, videos
+imageio-ffmpeg  # video renderer (stringart_video.py): H.264 encoding, audio
